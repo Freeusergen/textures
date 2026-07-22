@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>LuxPack Studio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🧱 LuxPack Studio</h1>
+
+<p>Bedrock Texture Editor</p>
+
+</header>
+
+
+
+<div class="search">
+
+<input
+id="search"
+placeholder="Search Minecraft textures..."
+oninput="searchTextures(this.value)"
+>
+
+</div>
+
+
+
+<div class="tabs">
+
+<button onclick="filterCategory('all')">
+All
+</button>
+
+<button onclick="filterCategory('blocks')">
+Blocks
+</button>
+
+
+<button onclick="filterCategory('items')">
+Items
+</button>
+
+
+<button onclick="filterCategory('gui')">
+GUI
+</button>
+
+
+<button onclick="filterCategory('entity')">
+Entities
+</button>
+
+
+</div>
+
+
+
+
+<div id="library">
+
+Loading textures...
+
+</div>
+
+
+
+
+<div class="editor">
+
+
+<h2 id="selected">
+Select a texture
+</h2>
+
+
+<canvas
+id="canvas"
+width="256"
+height="256">
+</canvas>
+
+
+
+<div>
+
+<input 
+type="color"
+id="color"
+>
+
+
+<input
+type="range"
+id="size"
+min="1"
+max="30"
+value="5"
+>
+
+</div>
+
+
+
+</div>
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
